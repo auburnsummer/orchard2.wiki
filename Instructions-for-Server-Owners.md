@@ -5,11 +5,15 @@ This page is for owners of Discord servers that want to make their server able t
  - You must have either Administrator or Manage Server permissions in the server, to add the Rhythm Café bot.
  - You must be "Owner" of a Rhythm Café group. You can create a group on your profile page in the "Groups" section.
 
-# Terminology
+# Background
 
- - A **Group** is 
+ - A **group** is a Rhythm Café concept. A group can have members and publishes levels. All levels in Rhythm Café must be part of a group.
+ - A Discord server is connected to a group. Any number of Discord servers can be connected to the same group.
+ - Once a Discord server
 
 # How-to
 
  1. Click [this link][1] to invite the bot to your server.
+
+[1]: https://discord.com/oauth2/authorize?client_id=1394675919351840838&integration_type=0&scope=applications.commands
 
