@@ -17,3 +17,18 @@ This page is for owners of Discord servers that want to make their server able t
 
 [1]: https://discord.com/oauth2/authorize?client_id=1394675919351840838&integration_type=0&scope=applications.commands
 
+ 2. In the server, run the `/connectgroup` command and follow instructions.
+
+ 3. In the server, run the `/viewgroup` command and verify that the group is connected.
+
+ 4. By default, all commands in the server are limited to administrators. You can change this in Server Settings -> Integrations. Here are all the commands:
+
+| Command                        | What it does                                                                                                      | Typical setting                                                               |
+|--------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| Add to Rhythm Café             | Adds a level to Rhythm Café. The person who executes the command must be the person who posted the message.       | All members of the server who should be able to add their own levels          |
+| Add to Rhythm Café (delegated) | Similar to the above, but the person who executes the command does not need to be the same as the message poster. | Members of the server who help with level management, e.g. pharmacists in RDL |
+| `/connectgroup`                | Sets the connected group of the server.                                                                           | Admins only                                                                   |
+| `/version`                     | Prints the version of the bot.                                                                                    | Whatever you like                                                             |
+| `/viewgroup`                   | Prints the connected group of the server.                                                                         | Admins only                                                                   |
+
+
