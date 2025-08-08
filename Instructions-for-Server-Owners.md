@@ -9,7 +9,7 @@ This page is for owners of Discord servers that want to make their server able t
 
  - A **group** is a Rhythm Café concept. A group can have members and publishes levels. All levels in Rhythm Café must be part of a group.
  - A Discord server is connected to a group. Any number of Discord servers can be connected to the same group.
- - Once a Discord server
+ - Once a Discord server is connected to a group, anyone in the server who can use the Add message command can add a level using the group, even if they're not a member of the group. In this way, a Discord server acts as a proxy for a group.
 
 # How-to
 
