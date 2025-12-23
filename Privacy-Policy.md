@@ -4,6 +4,7 @@
 
      - username (from Discord)
      - profile picture (from Discord)
+     - email
 
     We will store this information for the duration your account exists.
 
