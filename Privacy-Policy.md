@@ -7,11 +7,20 @@
 
     We will store this information for the duration your account exists.
 
- 2. When you upload a level, we store the level.
+ 2. When you upload a level, we store the level and associated metadata.
 
  3. Data is generally retained for 180 days in backups, etc. 
 
 # Use of Cookies / Tracking
 
- 1. If you log in to the site, I use cookies to track your current login session.
+ 1. If you log in to the site, we use cookies to maintain your login session. We don't use cookies for advertising purposes.
+
+ 2. We may record your user identifier if an error occurs on the server for debugging purposes.
+
+# Third parties
+
+ 1. Access to the site is proxied via Cloudflare, and we use Cloudflare Web Analytics. https://www.cloudflare.com/privacypolicy/
+
+ 2. We use Sentry for crash reports. https://sentry.io/privacy/
+
 
