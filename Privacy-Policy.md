@@ -10,7 +10,7 @@
 
  2. When you upload a level, we store the level and associated metadata.
 
- 3. Data is generally retained for 180 days in backups, etc. 
+ 3. Data is retained for 180 days
 
 # Use of Cookies / Tracking
 
