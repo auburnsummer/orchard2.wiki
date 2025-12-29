@@ -27,8 +27,9 @@ This page is for owners of Discord servers that want to make their server able t
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
 | Add to Rhythm Café             | Adds a level to Rhythm Café. The person who executes the command must be the person who posted the message.       | All members of the server who should be able to add their own levels          |
 | Add to Rhythm Café (delegated) | Similar to the above, but the person who executes the command does not need to be the same as the message poster. | Members of the server who help with level management, e.g. pharmacists in RDL |
-| `/connectgroup`                | Sets the connected group of the server.                                                                           | Admins only                                                                   |
+| `/connectgroup`                | Sets the connected group of the server.                                                                           | Server owner only                                                                   |
 | `/version`                     | Prints the version of the bot.                                                                                    | Whatever you like                                                             |
-| `/viewgroup`                   | Prints the connected group of the server.                                                                         | Admins only                                                                   |
+| `/viewgroup`                   | Prints the connected group of the server.                                                                         | Server admins only                                                                   |
+| `/becomeadmin`                 | The person who executes the command becomes an admin of the connected group. | Server admins only
 
 
