@@ -21,7 +21,9 @@ This page is for owners of Discord servers that want to make their server able t
 
  3. In the server, run the `/viewgroup` command and verify that the group is connected.
 
- 4. By default, all commands in the server are limited to administrators. You can change this in Server Settings -> Integrations. Here are all the commands, and how they might be typically set. Consider your server's needs when choosing who can use each command. For example, if you only want levels to be posted in a specific channel, you could restrict the "Add to Rhythm Café" command to only that channel.
+ 4. By default, all commands in the server are limited to administrators. You will need to change them in Server Settings -> Integrations.
+
+    Here are all the commands, and how they might be typically set. Consider your server's needs when choosing who can use each command. For example, if you only want levels to be posted in a specific channel, you could restrict the "Add to Rhythm Café" command to only that channel.
 
 | Command                        | What it does                                                                                                      | Typical setting                                                               |
 |--------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
