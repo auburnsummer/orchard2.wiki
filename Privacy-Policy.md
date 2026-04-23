@@ -4,11 +4,8 @@
 
      - username (from Discord)
      - profile picture (from Discord)
-     - email address (from Discord)
 
     We will store this information for the duration your account exists.
-
-    Emails are being stored in case Discord decides to do something really stupid and I have to fallback to email-based login. We do not send you any emails and do not share your email with third parties.
 
  2. When you upload a level, we store the level and associated metadata.
 
