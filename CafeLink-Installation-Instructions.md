@@ -4,12 +4,14 @@ It is developed by [nonperforming](https://github.com/nonperforming).
 
 # Installation Instructions
 
-There are two mods to install: [Pulse][1] and [CafeLink][2].
+There are two mods to install: [Pulse][1] and [CafeLink][2]. These are both distributed on Thunderstore.
 
 [1]: https://thunderstore.io/c/rhythm-doctor/p/nfrm/Pulse/
 [2]: https://thunderstore.io/c/rhythm-doctor/p/nfrm/CafeLink/
 
-Typically you will want to use a mod manager for this. Some options are [Gale][gale] or [r2modman][r2]. 
+Typically you will want to use a mod manager for this. This guide will use [r2modman][r2], although there are other options available such as [Gale][gale].
+
+> We recommend avoiding the official Thunderstore client (Overwolf), because it has ads.
 
 [gale]: https://github.com/Kesomannen/gale#installation
 [r2]: https://thunderstore.io/c/riskofrain2/p/ebkr/r2modman/
