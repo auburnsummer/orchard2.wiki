@@ -19,7 +19,7 @@ Typically you will want to use a mod manager for this. Some options are [Gale][g
 1. Install [r2modman][r2]
 2. Search for Rhythm Doctor and click Select Game
 3. Click on the "Online" tab to view mods. Navigate to CafeLink, then click Download, then Download with dependencies
-<img width="1765" height="654" alt="image" src="https://github.com/user-attachments/assets/16d009bc-58e9-472e-b870-c28f117b8864" />
+<img width="1765" height="454" alt="image" src="https://github.com/user-attachments/assets/16d009bc-58e9-472e-b870-c28f117b8864" />
 4. Click the "Start Modded" button to launch RD.
 
 # Using Gale
