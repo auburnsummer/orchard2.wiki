@@ -24,18 +24,6 @@ Typically you will want to use a mod manager for this. This guide will use [r2mo
 <img width="1765" height="454" alt="image" src="https://github.com/user-attachments/assets/16d009bc-58e9-472e-b870-c28f117b8864" />
 4. Click the "Start Modded" button to launch RD.
 
-# Using Gale
-
-1. Install [Gale][3]
-2. I will add further instructions here once I actually try this :)
-
-[3]: https://github.com/Kesomannen/gale#installation
-
-# Manual Method
-
-1. Install [BepInEx](https://docs.bepinex.dev/articles/user_guide/installation/index.html?tabs=tabid-win)
-2. Download the Pulse and CafeLink plugins and add them to the `plugins` folder in the Rhythm Doctor installation folder
-
 # Checking it works
 
 1. Enable direct links in rhythm.cafe settings then press the "Test Connection" button in rhythm.cafe's settings while RD is running. You may see a prompt appear like this which you should allow. (This is how rhythm.cafe communicates with the game)
