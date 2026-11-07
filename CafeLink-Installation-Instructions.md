@@ -36,4 +36,8 @@ Typically you will want to use a mod manager for this. This guide will use [r2mo
 
 1. To have it automatically launch the modded version of RD, you can copy the arguments from r2modman's "Help" page to the Launch Options in Steam.
 
-<img width="2983" height="1083" alt="image" src="https://github.com/user-attachments/assets/1bfe7a5c-1d95-4212-9745-bdeadb3293ee" />
+<img width="1750" height="495" alt="image" src="https://github.com/user-attachments/assets/59eeb490-a527-43ab-9c79-e9d2c2dc5dc1" />
+
+<img width="1231" height="762" alt="image" src="https://github.com/user-attachments/assets/a7e00d8f-e648-4fa2-87c0-e62bcb34b719" />
+
+
