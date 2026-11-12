@@ -24,7 +24,7 @@ Typically you will want to use a mod manager for this. This guide will use [r2mo
 <img width="1765" height="454" alt="image" src="https://github.com/user-attachments/assets/16d009bc-58e9-472e-b870-c28f117b8864" />
 4. Click the "Start Modded" button to launch RD.
 
-# Checking it works
+## Checking it works
 
 1. Enable direct links in rhythm.cafe settings then press the "Test Connection" button in rhythm.cafe's settings while RD is running. You may see a prompt appear like this which you should allow. (This is how rhythm.cafe communicates with the game)
 
@@ -32,7 +32,7 @@ Typically you will want to use a mod manager for this. This guide will use [r2mo
 
 2. You should see a success message. 
 
-# Setting up Steam
+## Setting up Steam
 
 1. To have it automatically launch the modded version of RD, you can copy the arguments from r2modman's "Help" page to the Launch Options in Steam.
 
