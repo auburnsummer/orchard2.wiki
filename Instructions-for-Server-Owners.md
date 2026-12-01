@@ -15,7 +15,7 @@ This page is for owners of Discord servers that want to make their server able t
 
  1. Click [this link][1] to invite the bot to your server.
 
-[1]: https://discord.com/oauth2/authorize?client_id=1394675919351840838&integration_type=0&scope=applications.commands
+[1]: https://discord.com/oauth2/authorize?client_id=1394675919351840838
 
  2. In the server, run the `/connectgroup` command and follow instructions.
 
